@@ -11,7 +11,7 @@ type SectionProps = {
 export default function Section({ id, title, className = "", children }: SectionProps) {
   return (
     <Container component="section" id={id} maxWidth={false} className={`content-width section ${className}`}>
-      <Typography variant="h5" component="h2" className="section-title" sx={{ mb: 3 }}>
+      <Typography variant="h5" component="h2" className="section-title" sx={{ mb: 2 }}>
         {title}
       </Typography>
       {children}

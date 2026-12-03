@@ -27,19 +27,24 @@ const icons = {
   email: EmailIcon,
 };
 
-export default function SocialLinks() {
+export default function SocialLinks({ email }: { email?: string }) {
   return (
     <Stack direction="row" spacing={1}>
       {links.map((link) => {
         const Icon = icons[link.icon as keyof typeof icons] || LinkIcon;
+        const href = link.useMail ? (email ? `${link.url}${email}` : "") : link.url;
+
+        if (!href) {
+          return null;
+        }
 
         return (
           <IconButton
             key={link.name}
             className={`icon-link ${link.className || ""}`}
-            href={link.url}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={href}
+            target={link.useMail ? undefined : "_blank"}
+            rel={link.useMail ? undefined : "noopener noreferrer"}
             aria-label={link.name}
             title={link.name}
           >

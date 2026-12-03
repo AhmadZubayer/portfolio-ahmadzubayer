@@ -1,27 +1,45 @@
 {
   "id": "co-curricular",
   "title": "Co-curricular activities",
+  "imageFolder": "/cocurriculars",
   "items": [
     {
-      "role": "Graphic & IT Volunteer",
-      "organization": "AIUB Community of Engineering Students (ACES)",
-      "start": "Aug 2025",
-      "end": "Mar 2026",
-      "description": ""
+      "id": "c3",
+      "uni": "aiub",
+      "title": "Graphics & IT Volunteer",
+      "org": "AIUB Community of Engineering Students (ACES)",
+      "logo": "/club-logo/aces.png",
+      "link": "https://www.aiub.edu/faculties/engg/departments/eee/clubs/aces-club",
+      "timeline": "2025 – 2026",
+      "description": [
+        "Designed graphics and banners, and worked on event management and field work. Joined industrial tours, and helped organize and manage engineering technical seminars."
+      ]
     },
     {
-      "role": "Gold Award Program",
-      "organization": "The Duke of Edinburgh's International Award Foundation",
-      "start": "Mar 2025",
-      "end": "Present",
-      "description": ""
+      "id": "c2",
+      "uni": "aiub",
+      "title": "Gold Awardee",
+      "org": "The Duke of Edinburgh's International Award, AIUB",
+      "logo": "/club-logo/dea-logo.png",
+      "link": "https://intaward.org/",
+      "timeline": "Awarded Dec 09, 2026",
+      "description": [
+        "Received the Gold Award on December 09, 2026. Over the 18-month award program, we took part in volunteer service, extracurricular skill development and physical recreation.",
+        "For the adventurous journey, from April 23 to 26, 2026 at Foy's Lake, Chattogram, Bangladesh, I took an active part in hill hiking, zip-lining, archery, kayaking, obstacle jumping, a commando obstacle course and more.",
+        "For the residential project, from July 03 to 06, 2026, the team went to Board Bazar, Gazipur to assess the local hygienic water situation, teach local people about water safety, and distribute OASIS water purification tablets."
+      ]
     },
     {
-      "role": "Member",
-      "organization": "IEEE AIUB Student Branch",
-      "start": "2026",
-      "end": "Present",
-      "description": ""
+      "id": "c1",
+      "uni": "aiub",
+      "title": "Member",
+      "org": "IEEE AIUB Student Branch",
+      "logo": "/club-logo/ieee-aiubsb-logo.png",
+      "link": "https://www.aiub.edu/faculties/engg/departments/eee/clubs/ieee-club",
+      "timeline": "2026 – Present",
+      "description": [
+        "Attended several IEEE technical seminars and skill development sessions, and submitted research papers as first author to several IEEE conferences."
+      ]
     }
   ]
 }

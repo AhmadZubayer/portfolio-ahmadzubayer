@@ -23,7 +23,7 @@ export default function ProjectGrid() {
 
   return (
     <>
-      <Grid container spacing={3}>
+      <Grid container spacing={2}>
         {projects.items.map((project) => (
           <Grid key={project.id} size={{ xs: 12, sm: 6, md: 4 }}>
             <SleekCard className="project-card" onClick={() => openProject(project)}>
@@ -38,7 +38,7 @@ export default function ProjectGrid() {
                   />
                 )}
               </Box>
-              <Typography variant="subtitle1" component="h3" className="sleek-card-title" sx={{ mt: 2 }}>
+              <Typography variant="subtitle1" component="h3" className="sleek-card-title font-main" sx={{ mt: 2 }}>
                 {project.name}
               </Typography>
               <Typography variant="body2" className="text-muted sleek-card-description" sx={{ mt: 0.5 }}>
@@ -46,7 +46,7 @@ export default function ProjectGrid() {
               </Typography>
               <Stack direction="row" sx={{ flexWrap: "wrap", gap: 0.75, mt: 1.5 }}>
                 {project.tags.map((tag) => (
-                  <Chip key={tag} label={tag} size="small" className="chip" />
+                  <Chip key={tag} label={tag} size="small" className="chip glossy" />
                 ))}
               </Stack>
               <Box sx={{ mt: "auto", pt: 1.5 }}>

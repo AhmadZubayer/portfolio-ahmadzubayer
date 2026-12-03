@@ -1,0 +1,36 @@
+{
+  "uni": "aiub",
+  "degree": "Bachelor of Science in Computer Science & Engineering",
+  "institution": "American International University – Bangladesh (AIUB)",
+  "logo": "/edu-logo/aiub-logo.webp",
+  "date": "Sep 2023 – Jul 2027",
+  "highlights": [
+    "CGPA: 3.94/4.00",
+    "Major: Software Engineering",
+    "Minor: Machine Learning"
+  ],
+  "groups": [
+    {
+      "title": "Major courses",
+      "items": [
+        "Advanced Programming in .NET",
+        "Advanced Programming in Web Technologies",
+        "Software Architecture & Design Patterns"
+      ]
+    },
+    {
+      "title": "Minor courses",
+      "items": [
+        "Machine Learning",
+        "Computer Vision & Pattern Recognition"
+      ]
+    },
+    {
+      "title": "Achievements",
+      "items": [
+        "Highest Academic Scholarship Recipient",
+        "Dean's Honor List Award for multiple semesters"
+      ]
+    }
+  ]
+}

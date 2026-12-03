@@ -1,0 +1,19 @@
+{
+  "className": "",
+  "opacity": 0.65,
+  "speed": 0.00012,
+  "resolution": 0.5,
+  "parallax": 0.05,
+  "glow": {
+    "color": "#7FB2EE",
+    "radius": 0.32,
+    "opacity": 0.45,
+    "ease": 0.06
+  },
+  "blobs": [
+    { "color": "#C9DEF7", "x": 0.15, "y": 0.2, "radius": 0.55, "driftX": 0.12, "driftY": 0.1, "phase": 0 },
+    { "color": "#E2DAF8", "x": 0.85, "y": 0.25, "radius": 0.5, "driftX": 0.1, "driftY": 0.14, "phase": 2 },
+    { "color": "#D6E6FA", "x": 0.55, "y": 0.85, "radius": 0.6, "driftX": 0.15, "driftY": 0.08, "phase": 4 },
+    { "color": "#BFD8F4", "x": 0.3, "y": 0.65, "radius": 0.4, "driftX": 0.1, "driftY": 0.12, "phase": 1 }
+  ]
+}

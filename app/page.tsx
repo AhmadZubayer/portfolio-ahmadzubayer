@@ -1,3 +1,4 @@
+import MeshBackground from "@/components/MeshBackground";
 import Navbar from "@/components/Navbar";
 import ScrollProgress from "@/components/ScrollProgress";
 import HeroSection from "@/components/sections/HeroSection";
@@ -15,6 +16,7 @@ import ContactFooter from "@/components/sections/ContactFooter";
 export default function Home() {
   return (
     <>
+      <MeshBackground />
       <ScrollProgress />
       <Navbar />
       <main>

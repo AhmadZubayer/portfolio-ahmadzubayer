@@ -1,0 +1,25 @@
+{
+  "sourceFolder": "photos-original",
+  "outputFolder": "public",
+  "maxSize": 2000,
+  "jpegQuality": 85,
+  "webpQuality": 85,
+  "copyright": "© Ahmad Zubayer",
+  "watermark": {
+    "text": "© Ahmad Zubayer",
+    "opacity": 0.22,
+    "fontScale": 0.03,
+    "minFontSize": 14,
+    "marginScale": 0.025,
+    "fontFamily": "Arial, Helvetica, sans-serif"
+  },
+  "extensions": [".jpg", ".jpeg", ".png", ".webp"],
+  "folders": [
+    { "path": "participations", "watermark": true },
+    { "path": "research", "watermark": true },
+    { "path": "cocurriculars", "watermark": true },
+    { "path": "courses", "watermark": true },
+    { "path": "projects", "watermark": true },
+    { "path": "profile-photo", "watermark": false }
+  ]
+}

@@ -22,7 +22,7 @@ export default function HeroSection() {
           <Typography variant="h3" component="h1" className="text-heading" sx={{ fontWeight: 600 }}>
             {hero.name}
           </Typography>
-          <Typography variant="h6" component="p" className="text-body" sx={{ fontWeight: 400, mt: 1 }}>
+          <Typography variant="h6" component="p" className="text-body font-main" sx={{ fontWeight: 400, mt: 1 }}>
             {hero.subtitle}
           </Typography>
           <Typography variant="body1" className="text-muted" sx={{ mt: 2, maxWidth: 520 }}>
@@ -48,7 +48,7 @@ export default function HeroSection() {
           </Stack>
 
           <Box sx={{ mt: 2, ml: -1 }}>
-            <SocialLinks />
+            <SocialLinks email={process.env.MAIL} />
           </Box>
         </Grid>
 

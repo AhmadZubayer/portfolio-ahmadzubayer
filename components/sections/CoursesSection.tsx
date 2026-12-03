@@ -1,6 +1,7 @@
 import Section from "@/components/Section";
 import EntryList from "@/components/EntryList";
 import Entry from "@/components/Entry";
+import { getImages } from "@/lib/getImages";
 import courses from "@/library/courses.json";
 
 export default function CoursesSection() {
@@ -9,11 +10,12 @@ export default function CoursesSection() {
       <EntryList>
         {courses.items.map((course) => (
           <Entry
-            key={course.name + course.provider}
+            key={course.id}
             title={course.name}
             subtitle={course.provider}
             date={course.year}
             url={course.url}
+            images={getImages(`${courses.imageFolder}/${course.id}`, course.name)}
             linkLabel="View certificate ↗"
           />
         ))}

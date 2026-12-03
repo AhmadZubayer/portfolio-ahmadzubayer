@@ -2,11 +2,63 @@
   "id": "skills",
   "title": "Skills",
   "groups": [
-    { "name": "Languages", "skills": ["C#", "TypeScript", "Python"] },
-    { "name": "Frameworks", "skills": ["Next.js", "ASP.NET Core"] },
-    { "name": "AI Engineering", "skills": ["RAG", "Vector DB", "LangChain", "Fine-tuning", "Qwen", "Gemma"] },
-    { "name": "ML / DL", "skills": ["LightGBM", "TreeSHAP", "Reinforcement Learning", "CNN"] },
-    { "name": "Databases", "skills": ["PostgreSQL", "SQL Server", "Redis", "ChromaDB"] },
-    { "name": "Others", "skills": ["Git & GitHub", "CI/CD", "Linux"] }
+    {
+      "id": "s6",
+      "name": "Languages",
+      "skills": [
+        "C#",
+        "TypeScript",
+        "Python"
+      ]
+    },
+    {
+      "id": "s5",
+      "name": "Frameworks",
+      "skills": [
+        "Next.js",
+        "ASP.NET Core"
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "AI Engineering",
+      "skills": [
+        "RAG",
+        "Vector DB",
+        "LangChain",
+        "Fine-tuning",
+        "Qwen",
+        "Gemma"
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "ML / DL",
+      "skills": [
+        "LightGBM",
+        "TreeSHAP",
+        "Reinforcement Learning",
+        "CNN"
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Databases",
+      "skills": [
+        "PostgreSQL",
+        "SQL Server",
+        "Redis",
+        "ChromaDB"
+      ]
+    },
+    {
+      "id": "s1",
+      "name": "Others",
+      "skills": [
+        "Git & GitHub",
+        "CI/CD",
+        "Linux"
+      ]
+    }
   ]
 }

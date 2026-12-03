@@ -7,8 +7,8 @@
   "photo": {
     "src": "/profile-photo/ahmadzubayer.jpg",
     "alt": "Photo of Ahmad Zubayer",
-    "width": 2657,
-    "height": 3543
+    "width": 1500,
+    "height": 2000
   },
   "buttons": [
     {
@@ -18,9 +18,9 @@
       "newTab": false
     },
     {
-      "label": "Résumé ↗",
+      "label": "Résumé",
       "url": "https://drive.google.com/drive/folders/1rCyZvQBIwdxJf2Itz3wW2kB1POZLyvO7?usp=drive_link",
-      "style": "btn-2",
+      "style": "btn-3",
       "newTab": true
     }
   ]
