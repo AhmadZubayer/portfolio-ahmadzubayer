@@ -1,6 +1,6 @@
 "use server";
 
-import nodemailer from "nodemailer";
+import { createMailer } from "@/lib/mailer";
 import contact from "@/library/contact.json";
 
 export type ContactResult = {
@@ -30,15 +30,7 @@ export async function sendContactMessage(formData: FormData): Promise<ContactRes
     return { success: false, message: contact.form.missingMessage };
   }
 
-  const transporter = nodemailer.createTransport({
-    host: process.env.MAIL_HOST,
-    port: Number(process.env.MAIL_PORT),
-    secure: Number(process.env.MAIL_PORT) === 465,
-    auth: {
-      user: process.env.MAIL_USER,
-      pass: process.env.MAIL_PASS,
-    },
-  });
+  const transporter = createMailer();
 
   const text = [
     `Name: ${name}`,
@@ -51,7 +43,7 @@ export async function sendContactMessage(formData: FormData): Promise<ContactRes
   try {
     await transporter.sendMail({
       from: { name: contact.form.mailSenderName, address: process.env.MAIL_USER || "" },
-      to: contact.email,
+      to: process.env.MAIL,
       replyTo: EMAIL_PATTERN.test(details) ? details : undefined,
       subject: `${contact.form.mailSubjectPrefix} ${subject}`,
       text,

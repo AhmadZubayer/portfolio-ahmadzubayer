@@ -1,27 +1,44 @@
 {
   "id": "research",
   "title": "Research",
+  "imageFolder": "/research",
   "items": [
     {
+      "id": "r4",
       "title": "Seasonality-Aware Explainable Electricity Demand Forecasting for Power System Operators",
       "authors": "",
-      "venue": "14th International Conference on Electrical and Computer Engineering (ICECE), BUET, Dhaka",
+      "conf-name": "14th International Conference on Electrical and Computer Engineering (ICECE)",
+      "venue-location": "Bangladesh University of Engineering & Technology (BUET), Dhaka, Bangladesh",
       "year": "2026",
-      "status": "Conference Paper · IEEE",
+      "status": "Conference Paper · IEEE Xplore",
       "url": ""
     },
     {
+      "id": "r3",
       "title": "Emergency Disaster Risk Alert and Advisory System for Farmers Using Multi-Source APIs and Retrieval-Augmented LLMs",
       "authors": "",
-      "venue": "4th International Conference on Computing Advancements, AIUB, Dhaka",
+      "conf-name": "4th International Conference on Computing Advancements",
+      "venue-location": "American International University – Bangladesh (AIUB), Dhaka, Bangladesh",
       "year": "2026",
-      "status": "Conference Paper · ACM",
+      "status": "Conference Paper · ACM Digital Library",
       "url": ""
     },
     {
+      "id": "r2",
+      "title": "Explainable AI-Assisted System for Deepfake Image Detection and Flagging",
+      "authors": "",
+      "conf-name": "10th Annual Conference of the Communication and Journalism Educators' Network (CJEN) Bangladesh",
+      "venue-location": "American International University – Bangladesh (AIUB), Dhaka, Bangladesh",
+      "year": "2025",
+      "status": "Conference Presentation",
+      "url": ""
+    },
+    {
+      "id": "r1",
       "title": "Perception and Awareness of Artificial Intelligence in Cancer Research, Early Detection, and Prevention: A Statistical Analysis",
       "authors": "",
-      "venue": "National BioMed Health Conference, Dhaka Medical College",
+      "conf-name": "1st National BioMed Health Conference",
+      "venue-location": "Dhaka Medical College, Dhaka, Bangladesh",
       "year": "2025",
       "status": "Abstract Presentation",
       "url": ""

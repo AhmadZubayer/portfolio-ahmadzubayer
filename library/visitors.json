@@ -1,0 +1,90 @@
+{
+  "enabled": true,
+  "cookieName": "visit_seen",
+  "cookieHours": 24,
+  "maxEmailsPerHour": 60,
+  "hintWaitMs": 3000,
+  "timeZone": "Asia/Dhaka",
+  "mailSenderName": "Portfolio Visitor Alert",
+  "mailSubjectPrefix": "New visitor:",
+  "unknownLabel": "Unknown",
+  "directLabel": "Direct visit",
+  "notSetUpLabel": "Lookup not set up",
+  "mapUrl": "https://www.google.com/maps?q={lat},{lon}",
+  "ipLookupUrl": "https://api.ipinfo.io/lite/{ip}",
+  "ipLookupTimeoutMs": 2500,
+  "localAddresses": ["::1", "127.0.0.1", "::ffff:127.0.0.1"],
+  "botPattern": "bot|crawl|spider|slurp|facebookexternalhit|whatsapp|preview|curl|wget|python|axios|node-fetch|go-http|okhttp|headless|lighthouse|pingdom|uptime|monitor",
+  "acceptHints": "Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform-Version, Sec-CH-UA-Model, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-Device-Memory, Device-Memory",
+  "criticalHints": "Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform-Version, Sec-CH-UA-Model, Sec-CH-UA-Arch",
+  "geoHeaders": {
+    "city": ["x-vercel-ip-city", "cf-ipcity"],
+    "region": ["x-vercel-ip-country-region", "cf-region"],
+    "country": ["x-vercel-ip-country", "cf-ipcountry"],
+    "latitude": ["x-vercel-ip-latitude", "cf-iplatitude"],
+    "longitude": ["x-vercel-ip-longitude", "cf-iplongitude"],
+    "timeZone": ["x-vercel-ip-timezone", "cf-timezone"]
+  },
+  "browsers": [
+    { "name": "Edge", "pattern": "Edg/|EdgA/|EdgiOS/", "version": "Edg(?:A|iOS)?/([\\d.]+)" },
+    { "name": "Opera", "pattern": "OPR/|Opera", "version": "OPR/([\\d.]+)" },
+    { "name": "Samsung Internet", "pattern": "SamsungBrowser", "version": "SamsungBrowser/([\\d.]+)" },
+    { "name": "Chrome", "pattern": "Chrome/|CriOS/", "version": "(?:Chrome|CriOS)/([\\d.]+)" },
+    { "name": "Firefox", "pattern": "Firefox/|FxiOS/", "version": "(?:Firefox|FxiOS)/([\\d.]+)" },
+    { "name": "Safari", "pattern": "Safari/", "version": "Version/([\\d.]+)" }
+  ],
+  "systems": [
+    { "name": "Windows", "pattern": "Windows NT", "versionMap": [{ "from": 13, "name": "11" }, { "from": 1, "name": "10" }] },
+    { "name": "Android", "pattern": "Android", "version": "Android ([\\d.]+)" },
+    { "name": "iOS", "pattern": "iPhone|iPad|iPod", "version": "OS ([\\d_]+) like Mac" },
+    { "name": "macOS", "pattern": "Mac OS X|Macintosh" },
+    { "name": "ChromeOS", "pattern": "CrOS" },
+    { "name": "Linux", "pattern": "Linux" }
+  ],
+  "devices": [
+    { "name": "Tablet", "pattern": "iPad|Tablet|Android(?!.*Mobi)" },
+    { "name": "Mobile", "pattern": "Mobi|iPhone|iPod" },
+    { "name": "Desktop", "pattern": "." }
+  ],
+  "modelPatterns": ["Android [\\d.]+; (?:[a-z]{2}[-_][a-z]{2}; )?([^;)]+?)(?: Build|\\)|;)", "(iPhone|iPad|iPod)"],
+  "ignoredModels": ["K"],
+  "brands": [
+    { "name": "Apple", "pattern": "iPhone|iPad|iPod|Macintosh" },
+    { "name": "Samsung", "pattern": "SM-|SAMSUNG|Galaxy" },
+    { "name": "Google", "pattern": "Pixel" },
+    { "name": "Xiaomi", "pattern": "Redmi|Xiaomi|POCO" },
+    { "name": "OnePlus", "pattern": "OnePlus" },
+    { "name": "Realme", "pattern": "RMX\\d" },
+    { "name": "Oppo", "pattern": "OPPO|CPH\\d" },
+    { "name": "Vivo", "pattern": "vivo|V2\\d{3}" },
+    { "name": "Huawei", "pattern": "HUAWEI|Honor" },
+    { "name": "Motorola", "pattern": "moto|Motorola" },
+    { "name": "Nokia", "pattern": "Nokia" }
+  ],
+  "architectures": [
+    { "name": "x86 64-bit", "pattern": "x86_64|x64|Win64|WOW64|amd64" },
+    { "name": "ARM 64-bit", "pattern": "arm64|aarch64|iPhone|iPad" },
+    { "name": "ARM", "pattern": "armv\\d|\\barm" }
+  ],
+  "labels": {
+    "time": "Time",
+    "ip": "IP address",
+    "location": "Location",
+    "coordinates": "Coordinates (approx.)",
+    "map": "Map",
+    "timeZone": "Time zone",
+    "isp": "Internet provider",
+    "asn": "Network (ASN)",
+    "browser": "Browser",
+    "system": "Operating system",
+    "device": "Device type",
+    "brand": "Device brand",
+    "model": "Device model",
+    "architecture": "CPU architecture",
+    "memory": "RAM (approx.)",
+    "languages": "Languages",
+    "referrer": "Came from",
+    "page": "Page",
+    "userAgent": "User agent"
+  }
+}

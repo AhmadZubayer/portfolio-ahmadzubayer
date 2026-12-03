@@ -1,5 +1,5 @@
 {
-  "logo": "AHMAD ZUBAYER",
+  "logo": "Ahmad Zubayer",
   "items": [
     { "label": "Experience", "id": "experience", "className": "hidden" },
     { "label": "Projects", "id": "projects" },

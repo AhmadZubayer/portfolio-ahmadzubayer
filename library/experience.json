@@ -4,6 +4,7 @@
   "title": "Work & experience",
   "items": [
     {
+      "id": "w2",
       "role": "Software Engineer",
       "company": "Company Name",
       "location": "City, Country",
@@ -15,6 +16,7 @@
       ]
     },
     {
+      "id": "w1",
       "role": "Software Engineering Intern",
       "company": "Another Company",
       "location": "City, Country",

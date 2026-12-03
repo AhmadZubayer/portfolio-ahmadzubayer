@@ -1,19 +1,23 @@
 import Section from "@/components/Section";
 import EntryList from "@/components/EntryList";
 import Entry from "@/components/Entry";
+import { getActivities } from "@/lib/getActivities";
 import cocurricular from "@/library/cocurricular.json";
 
 export default function CoCurricularSection() {
   return (
     <Section id={cocurricular.id} title={cocurricular.title}>
       <EntryList>
-        {cocurricular.items.map((item) => (
+        {getActivities().map((item) => (
           <Entry
-            key={item.role + item.organization}
-            title={item.role}
-            subtitle={item.organization}
-            date={`${item.start} – ${item.end}`}
+            key={item.id}
+            title={item.title}
+            subtitle={item.org}
+            subtitleUrl={item.link}
+            logo={item.logo}
+            date={item.timeline}
             description={item.description}
+            images={item.gallery}
           />
         ))}
       </EntryList>

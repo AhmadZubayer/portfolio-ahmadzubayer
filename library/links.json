@@ -1,4 +1,5 @@
 [
+  { "name": "Email", "icon": "email", "url": "mailto:", "useMail": true },
   { "name": "GitHub", "icon": "github", "url": "https://github.com/AhmadZubayer" },
   { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/ahmadzubayer007/" },
   { "name": "ResearchGate", "icon": "researchgate", "url": "https://www.researchgate.net/" },

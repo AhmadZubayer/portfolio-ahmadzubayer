@@ -9,7 +9,7 @@ export default function ExperienceSection() {
       <EntryList>
         {experience.items.map((job) => (
           <Entry
-            key={job.role + job.company}
+            key={job.id}
             title={job.role}
             subtitle={`${job.company} · ${job.location}`}
             date={`${job.start} – ${job.end}`}

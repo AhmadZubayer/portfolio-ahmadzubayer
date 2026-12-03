@@ -1,4 +1,11 @@
 {
   "title": "Ahmad Zubayer | Portfolio",
-  "description": "Portfolio of Ahmad Zubayer, a Computer Science student at AIUB working on full-stack development, AI engineering and research."
+  "description": "Portfolio of Ahmad Zubayer, a Computer Science student at AIUB working on full-stack development, AI engineering and research.",
+  "openImageLabel": "Open image",
+  "closeImagesLabel": "Close images",
+  "imageAltLabel": "photo",
+  "sliderAutoplayDelay": 2000,
+  "blockContextMenu": true,
+  "expandLabel": "View more",
+  "collapseLabel": "View less"
 }

@@ -1,11 +1,10 @@
 {
   "id": "contact",
   "title": "Contact me",
-  "email": "ahmadzubayer007@gmail.com",
   "location": "Dhaka, Bangladesh",
-  "copyright": "© 2026 Ahmad Zubayer. All rights reserved.",
+  "privacyNote": "One more thing: This site logs each visit (IP address, approximate location, network and device details) so I know who stops by. Network details are looked up through IPinfo.",
   "form": {
-    "title": "Get in touch",
+    "title": "Send a Message",
     "nameLabel": "Your name",
     "contactLabel": "Your contact details",
     "contactHelper": "Email or phone number so I can reply",
@@ -16,6 +15,7 @@
     "successMessage": "Thank you! Your message has been sent.",
     "errorMessage": "Sorry, your message could not be sent. Please try again or email me directly.",
     "missingMessage": "Please fill in every field.",
+    "successDuration": 5000,
     "mailSubjectPrefix": "Portfolio contact:",
     "mailSenderName": "Portfolio Contact Form"
   }

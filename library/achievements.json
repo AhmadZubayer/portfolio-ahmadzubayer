@@ -1,8 +1,10 @@
 {
   "id": "achievements",
   "title": "Participation & achievements",
+  "imageFolder": "/participations",
   "items": [
     {
+      "id": "ex9",
       "title": "Finalist",
       "event": "The Infinity AI Buildfest 2026, CloudCamp Bangladesh",
       "year": "2026",
@@ -10,6 +12,15 @@
       "url": ""
     },
     {
+      "id": "ex8",
+      "title": "Dean's List Honors",
+      "event": "Faculty of Science and Technology, American International University – Bangladesh (AIUB)",
+      "year": "2025",
+      "description": "Awarded for multiple semesters, including Fall 2024–2025.",
+      "url": ""
+    },
+    {
+      "id": "ex7",
       "title": "Participant",
       "event": "NASA Space Apps Challenge",
       "year": "2025–26",
@@ -17,13 +28,15 @@
       "url": ""
     },
     {
+      "id": "ex6",
       "title": "Highest Academic Scholarship Recipient",
       "event": "American International University – Bangladesh (AIUB)",
-      "year": "",
+      "year": "2024–2027",
       "description": "",
       "url": ""
     },
     {
+      "id": "ex5",
       "title": "Finalist & Certified Microsoft Office Associate",
       "event": "Microsoft Office Specialist Championship Bangladesh",
       "year": "2025",
@@ -31,6 +44,7 @@
       "url": ""
     },
     {
+      "id": "ex4",
       "title": "Winner, Content Writing Competition",
       "event": "AIUB CS Fest",
       "year": "2024",
@@ -38,6 +52,7 @@
       "url": ""
     },
     {
+      "id": "ex3",
       "title": "2nd Runner-up, Poster Presentation",
       "event": "AIUB CS Fest",
       "year": "2024",
@@ -45,6 +60,7 @@
       "url": ""
     },
     {
+      "id": "ex2",
       "title": "Finalist",
       "event": "Cisco IoT Hackathon",
       "year": "2024",
@@ -52,6 +68,7 @@
       "url": ""
     },
     {
+      "id": "ex1",
       "title": "Finalist",
       "event": "Physics Central Poster Presentation, Department of Physics, AIUB",
       "year": "2023–24",
