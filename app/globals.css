@@ -1,10 +1,7 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap");
-
 :root {
 
-  --font-inter: "Inter", "Segoe UI", -apple-system, system-ui, Helvetica, Arial, sans-serif;
-  --font-lora: "Lora", Georgia, "Times New Roman", serif;
-  --font-playfair: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-inter: var(--font-inter-file), "Segoe UI", -apple-system, system-ui, Helvetica, Arial, sans-serif;
+  --font-playfair: var(--font-playfair-file), Georgia, "Times New Roman", serif;
   --font-main: var(--font-inter);
   --font-heading: var(--font-playfair);
 
