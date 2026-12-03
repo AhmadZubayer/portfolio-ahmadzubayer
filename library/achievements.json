@@ -1,0 +1,62 @@
+{
+  "id": "achievements",
+  "title": "Participation & achievements",
+  "items": [
+    {
+      "title": "Finalist",
+      "event": "The Infinity AI Buildfest 2026, CloudCamp Bangladesh",
+      "year": "2026",
+      "description": "",
+      "url": ""
+    },
+    {
+      "title": "Participant",
+      "event": "NASA Space Apps Challenge",
+      "year": "2025–26",
+      "description": "",
+      "url": ""
+    },
+    {
+      "title": "Highest Academic Scholarship Recipient",
+      "event": "American International University – Bangladesh (AIUB)",
+      "year": "",
+      "description": "",
+      "url": ""
+    },
+    {
+      "title": "Finalist & Certified Microsoft Office Associate",
+      "event": "Microsoft Office Specialist Championship Bangladesh",
+      "year": "2025",
+      "description": "",
+      "url": ""
+    },
+    {
+      "title": "Winner, Content Writing Competition",
+      "event": "AIUB CS Fest",
+      "year": "2024",
+      "description": "Topic: “The Future of AI: Prospects & Challenges”",
+      "url": ""
+    },
+    {
+      "title": "2nd Runner-up, Poster Presentation",
+      "event": "AIUB CS Fest",
+      "year": "2024",
+      "description": "Topic: “Brainchip & Machine Learning: The Future of Human-Machine Interaction”",
+      "url": ""
+    },
+    {
+      "title": "Finalist",
+      "event": "Cisco IoT Hackathon",
+      "year": "2024",
+      "description": "Project: “IoT-Powered Assistive Technology for the Disabled”",
+      "url": ""
+    },
+    {
+      "title": "Finalist",
+      "event": "Physics Central Poster Presentation, Department of Physics, AIUB",
+      "year": "2023–24",
+      "description": "",
+      "url": ""
+    }
+  ]
+}

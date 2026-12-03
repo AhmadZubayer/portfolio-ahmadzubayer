@@ -1,0 +1,12 @@
+{
+  "id": "skills",
+  "title": "Skills",
+  "groups": [
+    { "name": "Languages", "skills": ["C#", "TypeScript", "Python"] },
+    { "name": "Frameworks", "skills": ["Next.js", "ASP.NET Core"] },
+    { "name": "AI Engineering", "skills": ["RAG", "Vector DB", "LangChain", "Fine-tuning", "Qwen", "Gemma"] },
+    { "name": "ML / DL", "skills": ["LightGBM", "TreeSHAP", "Reinforcement Learning", "CNN"] },
+    { "name": "Databases", "skills": ["PostgreSQL", "SQL Server", "Redis", "ChromaDB"] },
+    { "name": "Others", "skills": ["Git & GitHub", "CI/CD", "Linux"] }
+  ]
+}

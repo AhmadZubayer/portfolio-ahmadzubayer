@@ -1,0 +1,27 @@
+{
+  "id": "co-curricular",
+  "title": "Co-curricular activities",
+  "items": [
+    {
+      "role": "Graphic & IT Volunteer",
+      "organization": "AIUB Community of Engineering Students (ACES)",
+      "start": "Aug 2025",
+      "end": "Mar 2026",
+      "description": ""
+    },
+    {
+      "role": "Gold Award Program",
+      "organization": "The Duke of Edinburgh's International Award Foundation",
+      "start": "Mar 2025",
+      "end": "Present",
+      "description": ""
+    },
+    {
+      "role": "Member",
+      "organization": "IEEE AIUB Student Branch",
+      "start": "2026",
+      "end": "Present",
+      "description": ""
+    }
+  ]
+}

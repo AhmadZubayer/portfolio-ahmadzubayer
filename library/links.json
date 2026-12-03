@@ -1,0 +1,6 @@
+[
+  { "name": "GitHub", "icon": "github", "url": "https://github.com/AhmadZubayer" },
+  { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/ahmadzubayer007/" },
+  { "name": "ResearchGate", "icon": "researchgate", "url": "https://www.researchgate.net/" },
+  { "name": "ORCID", "icon": "orcid", "url": "https://orcid.org/0009-0005-2033-9575", "className": "hidden" }
+]

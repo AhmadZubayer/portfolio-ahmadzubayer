@@ -1,0 +1,35 @@
+{
+  "id": "education",
+  "title": "Education",
+  "items": [
+    {
+      "degree": "BSc in Computer Science & Engineering",
+      "institution": "American International University – Bangladesh (AIUB)",
+      "logo": "/edu-logo/aiub-logo.webp",
+      "date": "Sep 2023 – Jul 2027",
+      "result": "CGPA: 3.94//4.00",
+      "details": "Major in Software Engineering · Completed Credits: 130",
+      "button": {
+        "label": "View details",
+        "url": "",
+        "style": "btn-3"
+      }
+    },
+    {
+      "degree": "Higher Secondary Certificate (HSC) · Science",
+      "institution": "Adamjee Cantonment College",
+      "logo": "/edu-logo/acc-logo.webp",
+      "date": "2022",
+      "result": "GPA: 5.00/5.00",
+      "details": ""
+    },
+    {
+      "degree": "Secondary School Certificate (SSC) · Science",
+      "institution": "Adamjee Cantonment Public School",
+      "logo": "/edu-logo/acps-logo.webp",
+      "date": "2020",
+      "result": "GPA: 5.00/5.00",
+      "details": ""
+    }
+  ]
+}

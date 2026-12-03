@@ -1,0 +1,240 @@
+{
+  "id": "projects",
+  "title": "Projects",
+  "viewMoreLabel": "View more",
+  "liveLabel": "View live",
+  "sourceLabel": "View src code",
+  "closeLabel": "Close project details",
+  "overviewTitle": "Overview",
+  "featuresTitle": "Key features",
+  "techTitle": "Tech stack",
+  "linksTitle": "More links",
+  "items": [
+    {
+      "id": "edrms",
+      "name": "Emergency Disaster Response & Management System",
+      "description": "A platform that brings emergency reporting, rescue, volunteers and relief distribution into one place.",
+      "screenshots": [
+        {
+          "src": "/projects/edrms/1.png",
+          "alt": "EDRMS home page",
+          "width": 1898,
+          "height": 923
+        },
+        {
+          "src": "/projects/edrms/2.png",
+          "alt": "EDRMS disaster warnings and alerts",
+          "width": 1901,
+          "height": 926
+        },
+        {
+          "src": "/projects/edrms/3.png",
+          "alt": "EDRMS rescue requests",
+          "width": 1895,
+          "height": 920
+        },
+        {
+          "src": "/projects/edrms/4.png",
+          "alt": "EDRMS donation campaign details",
+          "width": 1898,
+          "height": 927
+        },
+        {
+          "src": "/projects/edrms/5.png",
+          "alt": "EDRMS community posts",
+          "width": 1894,
+          "height": 919
+        },
+        {
+          "src": "/projects/edrms/6.png",
+          "alt": "EDRMS AI assistant chatbot",
+          "width": 558,
+          "height": 926
+        },
+        {
+          "src": "/projects/edrms/7.png",
+          "alt": "EDRMS database schema",
+          "width": 5330,
+          "height": 2715
+        }
+      ],
+      "tags": ["Next.js", "TypeScript", "NestJS", "PostgreSQL", "Material UI"],
+      "overview": "During disasters, affected people, volunteers and relief organizations often lack one place to communicate and coordinate. This system combines emergency reporting, rescue operations, volunteer management and relief distribution in a single web application with four roles: Users, Volunteers, Relief Organizations and Admins.",
+      "features": [
+        "Users report disasters with location, request rescue, share live location, find shelters and mark themselves safe",
+        "Volunteers get verified, accept nearby rescue tasks and update task progress",
+        "Relief organizations publish alerts and manage camps, inventory, donations and volunteer groups",
+        "Admins verify accounts and warnings, review critical requests and flag suspicious donations",
+        "AI assistant chatbot using Gemini tool calling on the public APIs",
+        "Stripe and bKash payments built with the Strategy Pattern",
+        "OpenStreetMap integration, PDF generation, soft delete with trash and role-based dashboards"
+      ],
+      "techStack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Material UI", "shadcn/ui", "NestJS", "PostgreSQL", "Gemini API", "Stripe", "bKash", "Leaflet", "Recharts", "Zod", "Axios", "Vercel"],
+      "liveUrl": "https://edrms-frontend-next-js.vercel.app/",
+      "sourceUrl": "https://github.com/AhmadZubayer/EDRMS-Frontend-NextJS-WebDevL2-A7",
+      "links": []
+    },
+    {
+      "id": "fixitnow",
+      "name": "FixItNow: Home Services Marketplace",
+      "description": "A full-stack marketplace that connects customers with trusted technicians for home services.",
+      "screenshots": [
+        {
+          "src": "/projects/fixitnow/1.jpg",
+          "alt": "FixItNow home page",
+          "width": 1901,
+          "height": 933
+        },
+        {
+          "src": "/projects/fixitnow/2.jpg",
+          "alt": "FixItNow technicians list",
+          "width": 1919,
+          "height": 933
+        },
+        {
+          "src": "/projects/fixitnow/3.png",
+          "alt": "FixItNow technician profile and booking",
+          "width": 1920,
+          "height": 1240
+        },
+        {
+          "src": "/projects/fixitnow/4.jpg",
+          "alt": "FixItNow admin overview",
+          "width": 1782,
+          "height": 877
+        },
+        {
+          "src": "/projects/fixitnow/5.png",
+          "alt": "FixItNow technician earnings",
+          "width": 1920,
+          "height": 962
+        },
+        {
+          "src": "/projects/fixitnow/6.jpg",
+          "alt": "FixItNow login page",
+          "width": 1919,
+          "height": 929
+        }
+      ],
+      "tags": ["Next.js", "Express", "Prisma", "PostgreSQL", "Stripe"],
+      "overview": "FixItNow lets customers browse home services, compare technicians, book a time and pay online. It has three roles: Customer, Technician and Admin, and follows a full booking lifecycle from request to completion.",
+      "features": [
+        "Booking lifecycle: Requested → Accepted → Paid → In progress → Completed",
+        "Secure online payments with Stripe",
+        "Automatic 85% technician and 15% platform payment split",
+        "Technician profiles, flexible scheduling and customer reviews",
+        "Separate dashboards for customers, technicians and admins across 24 routes",
+        "API documentation with Swagger and structured logging with Pino"
+      ],
+      "techStack": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "shadcn/ui", "Axios", "Express.js 5", "Prisma 7", "PostgreSQL", "Zod", "JWT", "bcrypt", "Stripe", "Swagger", "Pino", "Vercel"],
+      "liveUrl": "https://fixitnow-ahmadzubayer.vercel.app/",
+      "sourceUrl": "https://github.com/AhmadZubayer/FixItNow-Frontend-NextJS-WebDevL2A5",
+      "links": []
+    },
+    {
+      "id": "transitly",
+      "name": "Transitly: Seamless Ticket Booking & Management",
+      "description": "Browse, book and manage transport tickets with vendor and admin dashboards.",
+      "screenshots": [
+        {
+          "src": "/projects/transitly/1.png",
+          "alt": "Transitly home page",
+          "width": 1369,
+          "height": 620
+        },
+        {
+          "src": "/projects/transitly/2.png",
+          "alt": "Transitly featured tickets",
+          "width": 1287,
+          "height": 610
+        },
+        {
+          "src": "/projects/transitly/3.png",
+          "alt": "Transitly all tickets page",
+          "width": 1879,
+          "height": 916
+        },
+        {
+          "src": "/projects/transitly/4.png",
+          "alt": "Transitly my bookings dashboard",
+          "width": 1911,
+          "height": 922
+        },
+        {
+          "src": "/projects/transitly/5.png",
+          "alt": "Transitly vendor analytics",
+          "width": 1875,
+          "height": 911
+        },
+        {
+          "src": "/projects/transitly/6.png",
+          "alt": "Transitly PDF ticket",
+          "width": 1891,
+          "height": 919
+        }
+      ],
+      "tags": ["React", "Express", "MongoDB", "Firebase", "Stripe"],
+      "overview": "Transitly is a ticket booking platform with three roles: Customer, Vendor and Admin. Customers search and book tickets, vendors list and manage their tickets, and admins moderate the whole platform.",
+      "features": [
+        "Google One-Tap sign in with Firebase Authentication",
+        "Ticket search, filtering and sorting with dark and light mode",
+        "Stripe payments with booking status tracking",
+        "Downloadable PDF tickets",
+        "Vendor analytics dashboard with a 70% vendor and 30% platform split",
+        "Admin moderation, fraud marking and featured tickets"
+      ],
+      "techStack": ["React", "Vite", "Tailwind CSS", "DaisyUI", "Material UI", "TanStack Query", "React Hook Form", "Axios", "Express", "MongoDB", "Firebase", "Stripe", "SwiperJS", "SweetAlert2", "jsPDF", "Vercel"],
+      "liveUrl": "https://transitly-b857b.web.app",
+      "sourceUrl": "https://github.com/AhmadZubayer/Transitly-Clientside",
+      "links": [
+        {
+          "label": "Server source code ↗",
+          "url": "https://github.com/AhmadZubayer/Transitly-Serverside"
+        }
+      ]
+    },
+    {
+      "id": "handwriting-ocr",
+      "name": "Handwriting Recognition Tool",
+      "description": "A drawing canvas with real-time handwriting recognition built with OpenGL and Tesseract OCR.",
+      "screenshots": [
+        {
+          "src": "/projects/handwriting-ocr/1.png",
+          "alt": "Handwriting Recognition Tool welcome screen",
+          "width": 1911,
+          "height": 1025
+        },
+        {
+          "src": "/projects/handwriting-ocr/2.png",
+          "alt": "Handwriting recognised as text",
+          "width": 1911,
+          "height": 1023
+        },
+        {
+          "src": "/projects/handwriting-ocr/3.png",
+          "alt": "Drawing scaled up",
+          "width": 1259,
+          "height": 903
+        },
+        {
+          "src": "/projects/handwriting-ocr/4.png",
+          "alt": "Drawing translated up",
+          "width": 1222,
+          "height": 849
+        }
+      ],
+      "tags": ["C++", "OpenGL", "OpenCV", "Tesseract OCR"],
+      "overview": "A desktop application where you draw on a canvas and the text is recognised in real time. It was the final project for the Computer Graphics course at AIUB (Spring 2025-2026), supervised by Dipto Justin Gomes, built together with Md Abu Saieed and Rohan Rubayet.",
+      "features": [
+        "Drawing canvas with real-time OCR",
+        "Animated welcome page",
+        "Scale, translate and rotate transformations",
+        "Export the drawing as PNG and the recognised text as TXT"
+      ],
+      "techStack": ["C++", "OpenGL", "FreeGLUT", "GLFW", "GLEW", "OpenCV", "Tesseract OCR", "stb_image_write"],
+      "liveUrl": "https://github.com/AhmadZubayer/HandwritingRecognitionTool-OpenGL-TesseractOCR-ComputerGraphicsProject",
+      "sourceUrl": "https://github.com/AhmadZubayer/HandwritingRecognitionTool-OpenGL-TesseractOCR-ComputerGraphicsProject",
+      "links": []
+    }
+  ]
+}

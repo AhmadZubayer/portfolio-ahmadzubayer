@@ -1,0 +1,28 @@
+{
+  "id": "experience",
+  "className": "hidden",
+  "title": "Work & experience",
+  "items": [
+    {
+      "role": "Software Engineer",
+      "company": "Company Name",
+      "location": "City, Country",
+      "start": "Jan 2025",
+      "end": "Present",
+      "points": [
+        "What you built or improved, with a result if possible.",
+        "Another responsibility or achievement."
+      ]
+    },
+    {
+      "role": "Software Engineering Intern",
+      "company": "Another Company",
+      "location": "City, Country",
+      "start": "Jun 2024",
+      "end": "Dec 2024",
+      "points": [
+        "What you worked on during the internship."
+      ]
+    }
+  ]
+}

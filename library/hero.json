@@ -1,0 +1,27 @@
+{
+  "id": "home",
+  "greeting": "Hello, I'm",
+  "name": "Ahmad Zubayer.",
+  "subtitle": "Full-Stack Developer & AI Engineer",
+  "description": "Final-year Computer Science student at the American International University – Bangladesh, with experience in several projects involving full-stack development & AI engineering. Conducting research and thesis work in software, machine learning, AI agents, and operating system security. Seeking internships and jobs in software development or AI engineering.",
+  "photo": {
+    "src": "/profile-photo/ahmadzubayer.jpg",
+    "alt": "Photo of Ahmad Zubayer",
+    "width": 2657,
+    "height": 3543
+  },
+  "buttons": [
+    {
+      "label": "View projects",
+      "url": "#projects",
+      "style": "btn-1",
+      "newTab": false
+    },
+    {
+      "label": "Résumé ↗",
+      "url": "https://drive.google.com/drive/folders/1rCyZvQBIwdxJf2Itz3wW2kB1POZLyvO7?usp=drive_link",
+      "style": "btn-2",
+      "newTab": true
+    }
+  ]
+}

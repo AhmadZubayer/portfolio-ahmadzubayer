@@ -1,0 +1,11 @@
+{
+  "id": "courses",
+  "title": "Courses & certifications",
+  "items": [
+    { "name": "Deep Learning Specialization", "provider": "Andrew Ng, DeepLearning.AI", "year": "", "url": "" },
+    { "name": "Full-Stack Web App with Flutter & Spring Boot", "provider": "Datavvy Academy & Square Health", "year": "", "url": "" },
+    { "name": "Full-Stack Web Development (Levels 1 & 2)", "provider": "Programming Hero", "year": "", "url": "" },
+    { "name": "C# Fundamentals", "provider": "freeCodeCamp", "year": "", "url": "" },
+    { "name": "IT Essentials: PC Hardware and Software", "provider": "Cisco", "year": "", "url": "" }
+  ]
+}
